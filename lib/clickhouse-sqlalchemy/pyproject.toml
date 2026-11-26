@@ -11,6 +11,7 @@ readme = "README.rst"
 version = "0.1.3.14"
 
 [tool.poetry.dependencies]
+certifi = ">=2026.10.18"
 clickhouse-driver = "*"
 dill = "*"
 python = ">=3.12, <3.13"
@@ -29,6 +30,7 @@ clickhouse = "clickhouse_sqlalchemy.drivers.http.base:ClickHouseDialect_http"
 
 [tool.deptry.per_rule_ignores]
 DEP001 = ["ConfigParser", "cStringIO"]
+DEP002 = ["certifi"] # Security floor for requests.
 DEP003 = ["ConfigParser"]
 
 [tool.mypy]

@@ -9,6 +9,7 @@ version = "0.0.1"
 
 [tool.poetry.dependencies]
 aiohttp = {optional = true, version = "*"}
+anyio = ">=4.14.2"
 attrs = "*"
 dl-api-commons = {path = "../dl_api_commons"}
 dl-auth = {path = "../dl_auth"}
@@ -26,6 +27,9 @@ pytest-mock = "*"
 [tool.poetry.extras]
 aiohttp = ["aiohttp"]
 flask = ["flask"]
+
+[tool.deptry.per_rule_ignores]
+DEP002 = ["anyio"] # Security floor for httpx.
 
 [tool.mypy]
 check_untyped_defs = true

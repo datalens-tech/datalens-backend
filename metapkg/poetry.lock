@@ -1485,6 +1485,7 @@ files = []
 develop = true
 
 [package.dependencies]
+certifi = ">=2026.10.18"
 clickhouse-driver = "*"
 dill = "*"
 pytz = "*"
@@ -1734,6 +1735,7 @@ develop = true
 [package.dependencies]
 aiohttp = "*"
 attrs = "*"
+certifi = ">=2026.10.18"
 dl-auth = {path = "../dl_auth"}
 dl-constants = {path = "../dl_constants"}
 dl-logging = {path = "../dl_logging"}
@@ -3513,6 +3515,7 @@ files = []
 develop = true
 
 [package.dependencies]
+certifi = ">=2026.10.18"
 python-dateutil = "*"
 requests = "*"
 SQLAlchemy = "*"
@@ -3605,6 +3608,7 @@ files = []
 develop = true
 
 [package.dependencies]
+certifi = ">=2026.10.18"
 requests = "*"
 sqlalchemy = "*"
 
@@ -3833,6 +3837,7 @@ develop = true
 
 [package.dependencies]
 aiohttp = {version = "*", optional = true}
+anyio = ">=4.14.2"
 attrs = "*"
 dl-api-commons = {path = "../dl_api_commons"}
 dl-auth = {path = "../dl_auth"}

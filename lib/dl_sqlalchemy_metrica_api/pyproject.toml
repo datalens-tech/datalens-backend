@@ -8,6 +8,7 @@ readme = "README.md"
 version = "0.0.1"
 
 [tool.poetry.dependencies]
+certifi = ">=2026.10.18"
 python = ">=3.12, <3.13"
 python-dateutil = "*"
 requests = "*"
@@ -22,6 +23,9 @@ metrika_api = "dl_sqlalchemy_metrica_api.base:MetrikaApiDialect"
 
 [tool.deptry.package_module_name_map]
 python-dateutil = "dateutil"
+
+[tool.deptry.per_rule_ignores]
+DEP002 = ["certifi"] # Security floor for requests.
 
 [tool.mypy]
 check_untyped_defs = true
