@@ -10,6 +10,7 @@ version = "0.0.1"
 [tool.poetry.dependencies]
 aiohttp = "*"
 attrs = "*"
+certifi = ">=2026.10.18"
 dl-auth = {path = "../dl_auth"}
 dl-constants = {path = "../dl_constants"}
 dl-logging = {path = "../dl_logging"}
@@ -34,6 +35,7 @@ statcommons = {path = "../statcommons"}
 
 [tool.deptry.per_rule_ignores]
 DEP001 = ["uwsgidecorators"]
+DEP002 = ["certifi"] # Security floor for requests and sentry-sdk.
 DEP003 = ["uwsgidecorators"]
 
 [tool.mypy]

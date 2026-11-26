@@ -8,6 +8,7 @@ readme = "README.rst"
 version = "0.1"
 
 [tool.poetry.dependencies]
+certifi = ">=2026.10.18"
 python = ">=3.12, <3.13"
 requests = "*"
 sqlalchemy = "*"
@@ -17,6 +18,9 @@ pytest = "*"
 
 [tool.poetry.plugins."sqlalchemy.dialects"]
 bi_promql = "dl_sqlalchemy_promql.base:PromQLDialect"
+
+[tool.deptry.per_rule_ignores]
+DEP002 = ["certifi"] # Security floor for requests.
 
 [tool.mypy]
 check_untyped_defs = true
