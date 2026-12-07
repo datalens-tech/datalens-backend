@@ -12,6 +12,7 @@ aiohttp = "*"
 attrs = "*"
 boto3 = "*"
 botocore = "*"
+certifi = ">=2026.10.18"
 dl-api-commons = {path = "../dl_api_commons"}
 dl-configs = {path = "../dl_configs"}
 dl-s3 = {path = "../dl_s3"}
@@ -20,6 +21,9 @@ dl-utils = {path = "../dl_utils"}
 pytest = "*"
 python = ">=3.12, <3.13"
 pyyaml = "*"
+
+[tool.deptry.per_rule_ignores]
+DEP002 = ["certifi"] # Security floor for dl-api-commons.
 
 [tool.mypy]
 check_untyped_defs = true

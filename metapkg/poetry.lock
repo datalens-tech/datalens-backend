@@ -3462,6 +3462,7 @@ files = []
 develop = true
 
 [package.dependencies]
+certifi = ">=2026.10.18"
 clickhouse-sqlalchemy = {path = "../clickhouse-sqlalchemy"}
 dl-sqlalchemy-clickhouse = {path = "../dl_sqlalchemy_clickhouse"}
 dl-sqlalchemy-common = {path = "../dl_sqlalchemy_common"}
@@ -3481,6 +3482,7 @@ files = []
 develop = true
 
 [package.dependencies]
+certifi = ">=2026.10.18"
 clickhouse-sqlalchemy = {path = "../clickhouse-sqlalchemy"}
 dl-sqlalchemy-common = {path = "../dl_sqlalchemy_common"}
 sqlalchemy = "*"
@@ -3718,6 +3720,7 @@ aiohttp = "*"
 attrs = "*"
 boto3 = "*"
 botocore = "*"
+certifi = ">=2026.10.18"
 dl-api-commons = {path = "../dl_api_commons"}
 dl-configs = {path = "../dl_configs"}
 dl-s3 = {path = "../dl_s3"}
@@ -3764,6 +3767,7 @@ develop = true
 
 [package.dependencies]
 attrs = "*"
+certifi = ">=2026.10.18"
 dl-api-commons = {path = "../dl_api_commons"}
 
 [package.source]

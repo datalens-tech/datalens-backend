@@ -9,8 +9,12 @@ version = "0.0.1"
 
 [tool.poetry.dependencies]
 attrs = "*"
+certifi = ">=2026.10.18"
 dl-api-commons = {path = "../dl_api_commons"}
 python = ">=3.12, <3.13"
+
+[tool.deptry.per_rule_ignores]
+DEP002 = ["certifi"] # Security floor for dl-api-commons.
 
 [tool.mypy]
 check_untyped_defs = true
