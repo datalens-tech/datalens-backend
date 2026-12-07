@@ -8,6 +8,7 @@ readme = "README.rst"
 version = "0.3"
 
 [tool.poetry.dependencies]
+certifi = ">=2026.10.18"
 clickhouse-sqlalchemy = {path = "../clickhouse-sqlalchemy"}
 dl-sqlalchemy-common = {path = "../dl_sqlalchemy_common"}
 python = ">=3.12, <3.13"
@@ -19,6 +20,9 @@ pytest = "*"
 [tool.poetry.plugins."sqlalchemy.dialects"]
 bi_clickhouse = "dl_sqlalchemy_clickhouse.base:BIClickHouseDialect"
 bi_clickhouse_basic = "dl_sqlalchemy_clickhouse.base:BIClickHouseDialectBasic"
+
+[tool.deptry.per_rule_ignores]
+DEP002 = ["certifi"] # Security floor for clickhouse-sqlalchemy.
 
 [tool.mypy]
 check_untyped_defs = true

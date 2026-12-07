@@ -8,6 +8,7 @@ readme = "README.rst"
 version = "0.7"
 
 [tool.poetry.dependencies]
+certifi = ">=2026.10.18"
 clickhouse-sqlalchemy = {path = "../clickhouse-sqlalchemy"}
 dl-sqlalchemy-clickhouse = {path = "../dl_sqlalchemy_clickhouse"}
 dl-sqlalchemy-common = {path = "../dl_sqlalchemy_common"}
@@ -19,6 +20,7 @@ bi_chyt = "dl_sqlalchemy_chyt.base:BICHYTDialect"
 
 [tool.deptry.per_rule_ignores]
 DEP002 = [
+  "certifi", # Security floor for clickhouse-sqlalchemy.
   "dl-sqlalchemy-common",
 ]
 
