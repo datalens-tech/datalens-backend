@@ -1,4 +1,5 @@
 import json
+from unittest import mock
 
 import pytest
 
@@ -85,6 +86,14 @@ def test_nested_non_finite_numbers() -> None:
 def test_loads_reject_invalid_json(value: str | bytes) -> None:
     with pytest.raises(json.JSONDecodeError):
         dl_json.loads_str(value)
+
+
+def test_loads_reports_decoder_recursion_as_invalid_json() -> None:
+    with (
+        mock.patch.object(json.JSONDecoder, "decode", side_effect=RecursionError),
+        pytest.raises(json.JSONDecodeError, match="Maximum JSON nesting depth exceeded"),
+    ):
+        dl_json.loads_str("[]")
 
 
 def test_loads_escaped_surrogate_pair() -> None:

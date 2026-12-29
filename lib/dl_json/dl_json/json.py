@@ -61,6 +61,8 @@ def loads_str(obj: str | bytes | bytearray | memoryview) -> typing.Any:
             _compact_encoder.encode(result).encode("utf-8")
     except UnicodeError as error:
         raise json.JSONDecodeError("Invalid UTF-8", "", 0) from error
+    except RecursionError as error:
+        raise json.JSONDecodeError("Maximum JSON nesting depth exceeded", "", 0) from error
     return result
 
 
