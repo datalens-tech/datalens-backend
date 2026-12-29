@@ -70,7 +70,9 @@ def test_compact_utf8_json() -> None:
 
 
 def test_nested_non_finite_numbers() -> None:
-    value = {"NaN": [float("nan"), "NaN", {"Infinity": float("inf")}, (float("-inf"), "-Infinity")]}
+    value: dl_json.JsonSerializable = {
+        "NaN": [float("nan"), "NaN", {"Infinity": float("inf")}, (float("-inf"), "-Infinity")]
+    }
     expected = '{"NaN":[null,"NaN",{"Infinity":null},[null,"-Infinity"]]}'
     assert dl_json.dumps_str(value) == expected
     assert dl_json.dumps_bytes(value) == expected.encode("utf-8")
